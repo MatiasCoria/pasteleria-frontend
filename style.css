@@ -1,0 +1,179 @@
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+  line-height: 1.6;
+  margin: 0;
+  padding: 20px;
+}
+
+
+.container-main {
+  max-width: 800px;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+
+#error-mensaje {
+  color: #dc3545;
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+  padding: 10px 15px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  font-weight: 600;
+  display: block;
+}
+
+#error-mensaje:empty {
+  display: none;
+}
+
+#respuesta {
+  font-weight: 600;
+  color: #0d6efd;
+  background-color: #e7f1ff;
+  padding: 10px 15px;
+  border-radius: 6px;
+  margin-top: 15px;
+  display: inline-block;
+}
+
+
+input[type="text"],
+input[type="password"],
+input[type="number"],
+select {
+  padding: 8px 12px;
+  margin: 5px 0 15px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+  transition: border-color 0.2s;
+}
+
+input:focus {
+  border-color: #0d6efd;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.15);
+}
+
+button {
+  background-color: #0d6efd;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+button:hover {
+  background-color: #0b5ed7;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+
+#productId { width: 80px; text-align: center; }
+#deleteUserId { width: 100px; text-align: center; }
+#prodDescripcion { width: 100%; max-width: 350px; }
+
+
+#btnEliminarUsuario {
+  background-color: #dc3545;
+}
+#btnEliminarUsuario:hover {
+  background-color: #bb2d3b;
+}
+
+#logoutBtn {
+  background-color: #d05353;
+  margin-top: 15px;
+}
+#logoutBtn:hover {
+  background-color: #a73333;
+}
+
+
+.panel-rol {
+  display: none; 
+  margin-top: 25px;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.admin-panel {
+  background-color: #fff5f5;
+}
+
+.empleado-panel{
+  background-color: #ffd8c9;
+}
+
+.agregarProd-container{
+  background-color: #feebe4;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.cliente-panel {
+  background-color: #f5fff5;
+}
+
+
+.seccion-comun, 
+#seccion-productos {
+  margin-top: 25px;
+  padding: 20px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+}
+
+
+#seccion-productos,
+#logoutBtn {
+  display: none;
+}
+
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  border-radius: 6px;
+  overflow: hidden; 
+  border: 1px solid #dee2e6;
+}
+
+th, td {
+  padding: 12px 15px;
+  text-align: left;
+}
+
+th {
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f8f9fa;
+}
+
+tbody tr:hover {
+  background-color: #f1f3f5;
+}
